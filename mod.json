@@ -1,0 +1,25 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"android": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "miguel.bot-aprende",
+	"name": "Bot que aprende",
+	"developer": "Miguel",
+	"description": "Un bot que aprende por intentos a pasarse el nivel.",
+	"settings": {
+		"bot-activo": {
+			"type": "bool",
+			"name": "Activar bot",
+			"description": "El bot juega solo y aprende de cada muerte. Úsalo en modo normal (no práctica).",
+			"default": false
+		},
+		"auto-safe-mode": {
+			"type": "bool",
+			"name": "Auto Safe Mode",
+			"description": "Si está activo, mientras el bot juega no se guarda tu progreso ni porcentaje en el nivel.",
+			"default": true
+		}
+	}
+}
